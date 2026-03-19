@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3802325612828353399
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3802325612828353397}
+  - component: {fileID: 3802325612828353396}
+  m_Layer: 0
+  m_Name: Game Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3802325612828353397
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3802325612828353399}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 12.026124, y: 7.4747095, z: -0.22476357}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3802325612828353396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3802325612828353399}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a63d6bd2e26924645aabcf9861238a15, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playerPrefab: {fileID: 4817455541958457218, guid: 5f02373a499b82b4594173681d578fb1, type: 3}
+  respawnPoint: {fileID: 0}
+  isFullRun: 0
+  totalTime: 0
+  levelTime: 0
+  gameData:
+    bestOverallPlayers: []
+  playerName: 
+  commonTrack: {fileID: 8300000, guid: 4945797ed246def4c87080157b8111a4, type: 3}
+  level1Music: {fileID: 8300000, guid: 4c45328a7f8cf21428cc11162c48c18b, type: 3}
+  level2Music: {fileID: 8300000, guid: de17268388d18824788c4e12438be2ca, type: 3}
+  level3Music: {fileID: 8300000, guid: c25f0d193e9ceaa4ea5a5374b759ca26, type: 3}
